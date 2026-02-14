@@ -1,0 +1,8 @@
+Our DEPI graduation project
+
+1- MOHAMED ANWAR (team leader)
+2- KHALED SHAWKY
+3- MAZEN MOHAMED
+4- AHMED WAEL
+5- DIAA KOTB
+6- YOUSSEF
